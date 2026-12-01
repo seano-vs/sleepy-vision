@@ -1,0 +1,91 @@
+:root {
+  --bg: #f4f4f2;
+  --card: #ffffff;
+  --text: #17181a;
+  --muted: #6b6f76;
+  --line: #e3e3df;
+  --accent: #1f8f5a;
+  --accent-text: #ffffff;
+  --danger: #c0392b;
+  --g2-bg: #050805;
+  --g2-text: #5dff8f;
+  --g2-dim: #2fa85a;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101113;
+    --card: #1a1c1f;
+    --text: #ececec;
+    --muted: #9a9ea6;
+    --line: #2b2e33;
+    --accent: #36b878;
+    --accent-text: #0b0c0d;
+    --danger: #ff6b5b;
+  }
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); }
+body {
+  font: 16px/1.45 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+main { max-width: 640px; margin: 0 auto; padding: 16px; display: grid; gap: 14px; }
+main > * { min-width: 0; }
+
+.top h1 { margin: 8px 0 0; font-size: 26px; letter-spacing: -0.01em; }
+.top .sub { margin: 2px 0 0; color: var(--muted); }
+.badge {
+  display: inline-block; margin: 8px 0 0; padding: 2px 8px; border-radius: 99px;
+  font-size: 12px; background: var(--line); color: var(--muted);
+}
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.card h2 { margin: 0 0 10px; font-size: 15px; font-weight: 600; }
+.card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.card-head h2 { margin: 0; }
+
+label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+.row { display: flex; gap: 8px; }
+input {
+  flex: 1; min-width: 0; font: inherit; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text);
+}
+input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+button {
+  font: inherit; font-weight: 600; padding: 10px 16px; border-radius: 10px; border: 0;
+  background: var(--accent); color: var(--accent-text); cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: default; }
+button.ghost { background: transparent; color: var(--accent); padding: 6px 10px; }
+
+.status { margin: 8px 0 0; font-size: 13px; color: var(--muted); min-height: 1em; }
+.status.error { color: var(--danger); }
+.hint { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+
+/* ---- glasses preview: fixed 576x288 canvas, scaled to fit ---- */
+.g2-frame { position: relative; width: 100%; overflow: hidden; border-radius: 10px; background: var(--g2-bg); }
+.g2-display {
+  width: 576px; height: 288px; transform-origin: 0 0; color: var(--g2-text);
+  /* Arial's metrics are close to the G2 font (5px space, ~11px digits at this size). */
+  font: 20px/27px Arial, Helvetica, sans-serif; position: absolute; top: 0; left: 0;
+}
+.g2-header { height: 34px; padding: 4px; color: var(--g2-dim); overflow: hidden; }
+.g2-body { height: 252px; padding: 4px; margin-top: 2px; overflow: hidden; }
+.g2-line { position: relative; height: 27px; white-space: pre; }
+.g2-line span { position: absolute; top: 0; transform-origin: 0 0; }
+.g2-list { list-style: none; margin: 2px 0 0; padding: 4px; height: 252px; overflow: hidden; }
+.g2-list li { height: 40px; padding: 6px 8px; overflow: hidden; border: 1px solid transparent; border-radius: 6px; }
+.g2-list li.sel { border-color: var(--g2-text); }
+.g2-controls { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+.g2-controls button { padding: 8px 4px; font-size: 13px; background: var(--line); color: var(--text); }
+
+/* ---- league list ---- */
+.leagues { list-style: none; margin: 10px 0 0; padding: 0; }
+.leagues li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.leagues li:first-child { border-top: 0; }
+.leagues .info { flex: 1; min-width: 0; }
+.leagues .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.leagues .meta { font-size: 13px; color: var(--muted); }
+.leagues input[type='checkbox'] { flex: none; width: 22px; height: 22px; accent-color: var(--accent); }

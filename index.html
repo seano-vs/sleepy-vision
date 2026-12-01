@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Sleepy Vision</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main>
+      <header class="top">
+        <h1>Sleepy Vision</h1>
+        <p class="sub">Your Sleeper leagues on your G2</p>
+        <p class="badge" id="mode" hidden></p>
+      </header>
+
+      <section class="card">
+        <h2>Sleeper account</h2>
+        <form id="user-form" autocomplete="off">
+          <label for="username">Username</label>
+          <div class="row">
+            <input id="username" name="username" placeholder="your Sleeper username" autocapitalize="none" spellcheck="false" required />
+            <button type="submit" id="save">Save</button>
+          </div>
+          <p class="status" id="user-status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>On your glasses</h2>
+          <button type="button" class="ghost" id="refresh" title="Refresh now">Refresh</button>
+        </div>
+        <div id="preview" class="g2"></div>
+        <p class="hint">Swipe to page through matchup, lineups and standings. Tap opens a league or moves to the next page. Double-tap goes back.</p>
+        <p class="status" id="updated"></p>
+      </section>
+
+      <section class="card" id="leagues-card" hidden>
+        <h2>Leagues</h2>
+        <p class="hint">Choose which leagues appear on the glasses.</p>
+        <ul id="leagues" class="leagues"></ul>
+      </section>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

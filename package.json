@@ -1,0 +1,33 @@
+{
+  "name": "sleepy-vision",
+  "version": "0.1.0",
+  "description": "Sleeper fantasy football leagues on Even Realities G2 glasses",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "qr": "evenhub qr --port 5173",
+    "pack": "npm run build && evenhub pack app.json dist -o sleepy-vision.ehpk"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seano-vs/sleepy-vision.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seano-vs/sleepy-vision/issues"
+  },
+  "homepage": "https://github.com/seano-vs/sleepy-vision#readme",
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16",
+    "@evenrealities/pretext": "^0.1.4"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "^0.2.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  },
+  "private": true,
+  "type": "module"
+}

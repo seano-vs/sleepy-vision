@@ -1,0 +1,758 @@
+{
+"1067": {
+"player_id": "1067",
+"first_name": "Marvin",
+"last_name": "Jones",
+"position": "WR",
+"team": null
+},
+"1071": {
+"player_id": "1071",
+"first_name": "Mohamed",
+"last_name": "Sanu",
+"position": "WR",
+"team": null
+},
+"1110": {
+"player_id": "1110",
+"first_name": "T.Y.",
+"last_name": "Hilton",
+"position": "WR",
+"team": null
+},
+"1149": {
+"player_id": "1149",
+"first_name": "Alshon",
+"last_name": "Jeffery",
+"position": "WR",
+"team": null
+},
+"1234": {
+"player_id": "1234",
+"first_name": "Russell",
+"last_name": "Wilson",
+"position": "QB",
+"team": null
+},
+"1244": {
+"player_id": "1244",
+"first_name": "Josh",
+"last_name": "Gordon",
+"position": "WR",
+"team": null
+},
+"1339": {
+"player_id": "1339",
+"first_name": "Zach",
+"last_name": "Ertz",
+"position": "TE",
+"team": "PHI"
+},
+"1346": {
+"player_id": "1346",
+"first_name": "Marquise",
+"last_name": "Goodwin",
+"position": "WR",
+"team": null
+},
+"1352": {
+"player_id": "1352",
+"first_name": "Robert",
+"last_name": "Woods",
+"position": "WR",
+"team": null
+},
+"1466": {
+"player_id": "1466",
+"first_name": "Travis",
+"last_name": "Kelce",
+"position": "TE",
+"team": "KC"
+},
+"147": {
+"player_id": "147",
+"first_name": "DeSean",
+"last_name": "Jackson",
+"position": "WR",
+"team": null
+},
+"1479": {
+"player_id": "1479",
+"first_name": "Keenan",
+"last_name": "Allen",
+"position": "WR",
+"team": "SF"
+},
+"1500": {
+"player_id": "1500",
+"first_name": "Jordan",
+"last_name": "Reed",
+"position": "TE",
+"team": null
+},
+"1555": {
+"player_id": "1555",
+"first_name": "Kenny",
+"last_name": "Stills",
+"position": "WR",
+"team": null
+},
+"167": {
+"player_id": "167",
+"first_name": "Tom",
+"last_name": "Brady",
+"position": "QB",
+"team": null
+},
+"1706": {
+"player_id": "1706",
+"first_name": "Jack",
+"last_name": "Doyle",
+"position": "TE",
+"team": "IND"
+},
+"175": {
+"player_id": "175",
+"first_name": "Jordy",
+"last_name": "Nelson",
+"position": "WR",
+"team": null
+},
+"1793": {
+"player_id": "1793",
+"first_name": "Trey",
+"last_name": "Burton",
+"position": "TE",
+"team": null
+},
+"1825": {
+"player_id": "1825",
+"first_name": "Jarvis",
+"last_name": "Landry",
+"position": "WR",
+"team": null
+},
+"184": {
+"player_id": "184",
+"first_name": "Adrian",
+"last_name": "Peterson",
+"position": "RB",
+"team": null
+},
+"1848": {
+"player_id": "1848",
+"first_name": "James",
+"last_name": "White",
+"position": "RB",
+"team": null
+},
+"1901": {
+"player_id": "1901",
+"first_name": "Isaiah",
+"last_name": "Crowell",
+"position": "RB",
+"team": null
+},
+"1971": {
+"player_id": "1971",
+"first_name": "Donte",
+"last_name": "Moncrief",
+"position": "WR",
+"team": null
+},
+"1992": {
+"player_id": "1992",
+"first_name": "Allen",
+"last_name": "Robinson",
+"position": "WR",
+"team": null
+},
+"2078": {
+"player_id": "2078",
+"first_name": "Odell",
+"last_name": "Beckham Jr.",
+"position": "WR",
+"team": "MIN"
+},
+"2133": {
+"player_id": "2133",
+"first_name": "Davante",
+"last_name": "Adams",
+"position": "WR",
+"team": "LAR"
+},
+"2197": {
+"player_id": "2197",
+"first_name": "Brandin",
+"last_name": "Cooks",
+"position": "WR",
+"team": "SF"
+},
+"2216": {
+"player_id": "2216",
+"first_name": "Mike",
+"last_name": "Evans",
+"position": "WR",
+"team": "SF"
+},
+"223": {
+"player_id": "223",
+"first_name": "Larry",
+"last_name": "Fitzgerald",
+"position": "WR",
+"team": null
+},
+"2309": {
+"player_id": "2309",
+"first_name": "Amari",
+"last_name": "Cooper",
+"position": "WR",
+"team": null
+},
+"2315": {
+"player_id": "2315",
+"first_name": "Todd",
+"last_name": "Gurley",
+"position": "RB",
+"team": null
+},
+"2320": {
+"player_id": "2320",
+"first_name": "Melvin",
+"last_name": "Gordon",
+"position": "RB",
+"team": null
+},
+"2346": {
+"player_id": "2346",
+"first_name": "Devin",
+"last_name": "Funchess",
+"position": "TE",
+"team": null
+},
+"2374": {
+"player_id": "2374",
+"first_name": "Tyler",
+"last_name": "Lockett",
+"position": "WR",
+"team": null
+},
+"2378": {
+"player_id": "2378",
+"first_name": "Tevin",
+"last_name": "Coleman",
+"position": "RB",
+"team": null
+},
+"2382": {
+"player_id": "2382",
+"first_name": "Duke",
+"last_name": "Johnson",
+"position": "RB",
+"team": null
+},
+"2391": {
+"player_id": "2391",
+"first_name": "David",
+"last_name": "Johnson",
+"position": "RB",
+"team": null
+},
+"24": {
+"player_id": "24",
+"first_name": "Matt",
+"last_name": "Ryan",
+"position": "QB",
+"team": null
+},
+"2431": {
+"player_id": "2431",
+"first_name": "Mike",
+"last_name": "Davis",
+"position": "RB",
+"team": null
+},
+"268": {
+"player_id": "268",
+"first_name": "Alex",
+"last_name": "Smith",
+"position": "QB",
+"team": null
+},
+"2822": {
+"player_id": "2822",
+"first_name": "Adam",
+"last_name": "Humphries",
+"position": "WR",
+"team": null
+},
+"289": {
+"player_id": "289",
+"first_name": "Drew",
+"last_name": "Brees",
+"position": "QB",
+"team": null
+},
+"3163": {
+"player_id": "3163",
+"first_name": "Jared",
+"last_name": "Goff",
+"position": "QB",
+"team": "DET"
+},
+"3164": {
+"player_id": "3164",
+"first_name": "Ezekiel",
+"last_name": "Elliott",
+"position": "RB",
+"team": null
+},
+"3199": {
+"player_id": "3199",
+"first_name": "Michael",
+"last_name": "Thomas",
+"position": "WR",
+"team": null
+},
+"3225": {
+"player_id": "3225",
+"first_name": "Tyler",
+"last_name": "Boyd",
+"position": "WR",
+"team": null
+},
+"3242": {
+"player_id": "3242",
+"first_name": "Kenyan",
+"last_name": "Drake",
+"position": "RB",
+"team": null
+},
+"3306": {
+"player_id": "3306",
+"first_name": "Jordan",
+"last_name": "Howard",
+"position": "RB",
+"team": null
+},
+"331": {
+"player_id": "331",
+"first_name": "Philip",
+"last_name": "Rivers",
+"position": "QB",
+"team": null
+},
+"3321": {
+"player_id": "3321",
+"first_name": "Tyreek",
+"last_name": "Hill",
+"position": "WR",
+"team": null
+},
+"333": {
+"player_id": "333",
+"first_name": "Ryan",
+"last_name": "Fitzpatrick",
+"position": "QB",
+"team": null
+},
+"344": {
+"player_id": "344",
+"first_name": "Julian",
+"last_name": "Edelman",
+"position": "WR",
+"team": null
+},
+"3594": {
+"player_id": "3594",
+"first_name": "Peyton",
+"last_name": "Barber",
+"position": "RB",
+"team": null
+},
+"3650": {
+"player_id": "3650",
+"first_name": "Maurice",
+"last_name": "Harris",
+"position": "WR",
+"team": null
+},
+"3969": {
+"player_id": "3969",
+"first_name": "Leonard",
+"last_name": "Fournette",
+"position": "RB",
+"team": null
+},
+"3976": {
+"player_id": "3976",
+"first_name": "Mitchell",
+"last_name": "Trubisky",
+"position": "QB",
+"team": "TEN"
+},
+"4018": {
+"player_id": "4018",
+"first_name": "Joe",
+"last_name": "Mixon",
+"position": "RB",
+"team": null
+},
+"4033": {
+"player_id": "4033",
+"first_name": "David",
+"last_name": "Njoku",
+"position": "TE",
+"team": "LAC"
+},
+"4034": {
+"player_id": "4034",
+"first_name": "Christian",
+"last_name": "McCaffrey",
+"position": "RB",
+"team": "SF"
+},
+"4035": {
+"player_id": "4035",
+"first_name": "Alvin",
+"last_name": "Kamara",
+"position": "RB",
+"team": "NO"
+},
+"4038": {
+"player_id": "4038",
+"first_name": "John",
+"last_name": "Ross",
+"position": "WR",
+"team": null
+},
+"4039": {
+"player_id": "4039",
+"first_name": "Cooper",
+"last_name": "Kupp",
+"position": "WR",
+"team": "SEA"
+},
+"4040": {
+"player_id": "4040",
+"first_name": "JuJu",
+"last_name": "Smith-Schuster",
+"position": "WR",
+"team": null
+},
+"4046": {
+"player_id": "4046",
+"first_name": "Patrick",
+"last_name": "Mahomes",
+"position": "QB",
+"team": "KC"
+},
+"4055": {
+"player_id": "4055",
+"first_name": "O.J.",
+"last_name": "Howard",
+"position": "TE",
+"team": null
+},
+"4066": {
+"player_id": "4066",
+"first_name": "Evan",
+"last_name": "Engram",
+"position": "TE",
+"team": "DEN"
+},
+"4098": {
+"player_id": "4098",
+"first_name": "Kareem",
+"last_name": "Hunt",
+"position": "RB",
+"team": null
+},
+"4131": {
+"player_id": "4131",
+"first_name": "Kenny",
+"last_name": "Golladay",
+"position": "WR",
+"team": null
+},
+"4137": {
+"player_id": "4137",
+"first_name": "James",
+"last_name": "Conner",
+"position": "RB",
+"team": "ARI"
+},
+"4152": {
+"player_id": "4152",
+"first_name": "Marlon",
+"last_name": "Mack",
+"position": "RB",
+"team": null
+},
+"4157": {
+"player_id": "4157",
+"first_name": "Tarik",
+"last_name": "Cohen",
+"position": "RB",
+"team": null
+},
+"4199": {
+"player_id": "4199",
+"first_name": "Aaron",
+"last_name": "Jones Sr.",
+"position": "RB",
+"team": "MIN"
+},
+"4217": {
+"player_id": "4217",
+"first_name": "George",
+"last_name": "Kittle",
+"position": "TE",
+"team": "SF"
+},
+"4263": {
+"player_id": "4263",
+"first_name": "Elijah",
+"last_name": "McGuire",
+"position": "RB",
+"team": "KC"
+},
+"4455": {
+"player_id": "4455",
+"first_name": "Matt",
+"last_name": "Breida",
+"position": "RB",
+"team": null
+},
+"4866": {
+"player_id": "4866",
+"first_name": "Saquon",
+"last_name": "Barkley",
+"position": "RB",
+"team": "PHI"
+},
+"4950": {
+"player_id": "4950",
+"first_name": "Christian",
+"last_name": "Kirk",
+"position": "WR",
+"team": "SF"
+},
+"4981": {
+"player_id": "4981",
+"first_name": "Calvin",
+"last_name": "Ridley",
+"position": "WR",
+"team": "TEN"
+},
+"4983": {
+"player_id": "4983",
+"first_name": "DJ",
+"last_name": "Moore",
+"position": "WR",
+"team": "BUF"
+},
+"4988": {
+"player_id": "4988",
+"first_name": "Nick",
+"last_name": "Chubb",
+"position": "RB",
+"team": null
+},
+"5026": {
+"player_id": "5026",
+"first_name": "Tre'Quan",
+"last_name": "Smith",
+"position": "WR",
+"team": null
+},
+"5068": {
+"player_id": "5068",
+"first_name": "Kerryon",
+"last_name": "Johnson",
+"position": "RB",
+"team": null
+},
+"5086": {
+"player_id": "5086",
+"first_name": "Marquez",
+"last_name": "Valdes-Scantling",
+"position": "WR",
+"team": null
+},
+"515": {
+"player_id": "515",
+"first_name": "Rob",
+"last_name": "Gronkowski",
+"position": "TE",
+"team": null
+},
+"5310": {
+"player_id": "5310",
+"first_name": "Antonio",
+"last_name": "Callaway",
+"position": "WR",
+"team": null
+},
+"536": {
+"player_id": "536",
+"first_name": "Antonio",
+"last_name": "Brown",
+"position": "WR",
+"team": null
+},
+"58": {
+"player_id": "58",
+"first_name": "Greg",
+"last_name": "Olsen",
+"position": "TE",
+"team": null
+},
+"616": {
+"player_id": "616",
+"first_name": "Jimmy",
+"last_name": "Graham",
+"position": "TE",
+"team": null
+},
+"642": {
+"player_id": "642",
+"first_name": "Golden",
+"last_name": "Tate",
+"position": "WR",
+"team": null
+},
+"663": {
+"player_id": "663",
+"first_name": "Benjamin",
+"last_name": "Watson",
+"position": "TE",
+"team": null
+},
+"676": {
+"player_id": "676",
+"first_name": "LeSean",
+"last_name": "McCoy",
+"position": "RB",
+"team": null
+},
+"788": {
+"player_id": "788",
+"first_name": "Dion",
+"last_name": "Lewis",
+"position": "RB",
+"team": null
+},
+"829": {
+"player_id": "829",
+"first_name": "Andy",
+"last_name": "Dalton",
+"position": "QB",
+"team": "ATL"
+},
+"947": {
+"player_id": "947",
+"first_name": "Julio",
+"last_name": "Jones",
+"position": "WR",
+"team": null
+},
+"956": {
+"player_id": "956",
+"first_name": "Mark",
+"last_name": "Ingram",
+"position": "RB",
+"team": null
+},
+"96": {
+"player_id": "96",
+"first_name": "Aaron",
+"last_name": "Rodgers",
+"position": "QB",
+"team": null
+},
+"BUF": {
+"player_id": "BUF",
+"first_name": "Buffalo",
+"last_name": "Bills",
+"position": "DEF",
+"team": "BUF"
+},
+"CHI": {
+"player_id": "CHI",
+"first_name": "Chicago",
+"last_name": "Bears",
+"position": "DEF",
+"team": "CHI"
+},
+"CLE": {
+"player_id": "CLE",
+"first_name": "Cleveland",
+"last_name": "Browns",
+"position": "DEF",
+"team": "CLE"
+},
+"JAX": {
+"player_id": "JAX",
+"first_name": "Jacksonville",
+"last_name": "Jaguars",
+"position": "DEF",
+"team": "JAX"
+},
+"KC": {
+"player_id": "KC",
+"first_name": "Kansas City",
+"last_name": "Chiefs",
+"position": "DEF",
+"team": "KC"
+},
+"LAC": {
+"player_id": "LAC",
+"first_name": "Los Angeles",
+"last_name": "Chargers",
+"position": "DEF",
+"team": "LAC"
+},
+"LAR": {
+"player_id": "LAR",
+"first_name": "Los Angeles",
+"last_name": "Rams",
+"position": "DEF",
+"team": "LAR"
+},
+"NE": {
+"player_id": "NE",
+"first_name": "New England",
+"last_name": "Patriots",
+"position": "DEF",
+"team": "NE"
+},
+"NO": {
+"player_id": "NO",
+"first_name": "New Orleans",
+"last_name": "Saints",
+"position": "DEF",
+"team": "NO"
+},
+"NYJ": {
+"player_id": "NYJ",
+"first_name": "New York",
+"last_name": "Jets",
+"position": "DEF",
+"team": "NYJ"
+},
+"PHI": {
+"player_id": "PHI",
+"first_name": "Philadelphia",
+"last_name": "Eagles",
+"position": "DEF",
+"team": "PHI"
+},
+"WAS": {
+"player_id": "WAS",
+"first_name": "Washington",
+"last_name": "Commanders",
+"position": "DEF",
+"team": "WAS"
+}
+}
