@@ -30,6 +30,20 @@ The phone page (the plugin's WebView in the Even app) has:
 - a **live preview** of the glasses display. Its buttons (or the arrow keys, Enter and Esc) work the glasses too
 - **league toggles** that pick which leagues show up on the glasses
 
+## Try it on your glasses (no computer needed)
+
+Every push builds the app and publishes it to GitHub Pages at
+**https://seano-vs.github.io/sleepy-vision/**. The Even app's developer mode can load that URL directly:
+
+1. One-time setup: in the repo, open **Settings → Pages** and set **Source** to **GitHub Actions**. Then re-run the latest "Build and deploy" workflow.
+2. In the Even app, turn on developer mode and scan this QR code. It's just the URL above, so show it on any other screen.
+
+   <img src="docs/dev-qr.png" width="200" alt="QR code for https://seano-vs.github.io/sleepy-vision/">
+
+3. Enter your Sleeper username on the page that opens. The glasses update right away.
+
+Each workflow run also attaches the packaged `sleepy-vision.ehpk` as a downloadable artifact. You can upload it through the Even Hub developer portal for a beta install.
+
 ## Development
 
 ```bash
